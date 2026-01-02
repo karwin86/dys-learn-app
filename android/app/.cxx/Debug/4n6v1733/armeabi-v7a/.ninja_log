@@ -1,0 +1,17 @@
+# ninja log v5
+4	43	0	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/.cxx/Debug/4n6v1733/armeabi-v7a/CMakeFiles/cmake.verify_globs	32a3d5b495b0f7d1
+74	2756	7890272915551192	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/615b45a1875356a019a559f9c20aa6e9/renderer/components/safeareacontext/States.cpp.o	ea06f56e5b504ea9
+52	3368	7890272921673435	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/5060b82a56dcc34c15269746a56284c9/components/safeareacontext/EventEmitters.cpp.o	5e2f8688964c54b0
+99	3806	7890272926026657	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7e02a853a9569d70fbff13d1cf220ac5/source/codegen/jni/safeareacontext-generated.cpp.o	916d889153828d53
+10	4336	7890272931323978	CMakeFiles/appmodules.dir/OnLoad.cpp.o	36052ae72587ed1f
+31	4793	7890272932559429	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d16e182af37f5681d51a74d82337173/safeareacontext/RNCSafeAreaViewState.cpp.o	fb7e3cd7f0fee506
+85	4799	7890272934891904	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/5060b82a56dcc34c15269746a56284c9/components/safeareacontext/ShadowNodes.cpp.o	fc750d728a8fa7a2
+63	4886	7890272936763630	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/615b45a1875356a019a559f9c20aa6e9/renderer/components/safeareacontext/Props.cpp.o	18a3ac632914fd8e
+20	5282	7890272940798884	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d16e182af37f5681d51a74d82337173/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	33b4771ec5274fbe
+42	5388	7890272941799729	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/91a8f66aafcdc9381fcaf1727a92f244/safeareacontext/ComponentDescriptors.cpp.o	140cbbd2c2d1179d
+5388	5535	7890272943321632	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/build/intermediates/cxx/Debug/4n6v1733/obj/armeabi-v7a/libreact_codegen_safeareacontext.so	5decc4f8dd2c04f2
+2	5873	7890272946553950	CMakeFiles/appmodules.dir/D_/Github-Projects/Dys-Learn/DysLearnApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	428eb1fb38dc538d
+5873	5995	7890272947976291	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/build/intermediates/cxx/Debug/4n6v1733/obj/armeabi-v7a/libappmodules.so	3fafd483fc3a30bf
+3	27	0	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/.cxx/Debug/4n6v1733/armeabi-v7a/CMakeFiles/cmake.verify_globs	32a3d5b495b0f7d1
+2	31	0	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/.cxx/Debug/4n6v1733/armeabi-v7a/CMakeFiles/cmake.verify_globs	32a3d5b495b0f7d1
+2	30	0	D:/Github-Projects/Dys-Learn/DysLearnApp/android/app/.cxx/Debug/4n6v1733/armeabi-v7a/CMakeFiles/cmake.verify_globs	32a3d5b495b0f7d1
